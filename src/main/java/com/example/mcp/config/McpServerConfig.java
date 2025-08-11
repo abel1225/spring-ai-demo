@@ -10,7 +10,7 @@ import org.springframework.context.annotation.Configuration;
 /**
  * MCP服务器配置类，负责注册MCP工具
  */
-@Configuration
+//@Configuration
 public class McpServerConfig {
 
   /**

@@ -30,7 +30,7 @@ public class ChatClientConfig {
                     "你可以根据书名模糊查询、根据作者查询和根据分类查询图书。" +
                     "回复时，请使用简洁友好的语言，并将图书信息整理为易读的格式。")
             // 注册工具方法
-            .defaultTools(toolCallbackProvider)
+            .defaultToolCallbacks(toolCallbackProvider)
             .build();
   }
 }
